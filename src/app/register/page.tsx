@@ -13,7 +13,7 @@ export default function RegisterPage() {
 
     const router = useRouter();
     const [username, setUsername] = useState('');
-    const [password, setPassword] = useState(''); // fixed typo
+    const [password, setPassword] = useState(''); 
     const [error, setError] = useState('');
 
     async function handleRegister(e: FormEvent) {
