@@ -23,7 +23,6 @@ export default function DashboardHome() {
             console.error("Token decoding failed:", e);
         }
     }
-
     return (
         <div className="p-6 bg-[#f0f2f5] min-h-screen">
 
