@@ -45,7 +45,7 @@ export default function LoginPage() {
     <div className="flex items-center justify-center h-screen bg-[#f0f2f5]">
       <Card className="w-full max-w-sm p-8 rounded-3xl shadow-xl border border-gray-200 bg-white">
         <CardContent>
-          <h1 className="text-3xl font-bold mb-6 text-center text-gray-800">Welcome Back</h1>
+          <h1 className="text-3xl font-bold mb-6 text-center text-gray-800">LOGIN</h1>
 
           <form onSubmit={handleLogin} className="space-y-5">
             <Input 
