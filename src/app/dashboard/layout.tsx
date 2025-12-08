@@ -22,7 +22,7 @@ export default function DashboardLayout({children}: {
     }
 
     return (
-        <div className="p-6">
+        <div className="p-4">
         <header className="flex justify-between items-center mb-6">
         <h1 className="text-2x1 font-bold">Dashboard</h1>
         <Button variant="destructive"onClick={handleLogout}>Logout</Button>
